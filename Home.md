@@ -3,3 +3,5 @@
 - [plus1のAPI [POST]](https://github.com/jphacks/A_2009/wiki/plus1%E3%81%AEAPI-%5BPOST%5D)
 
 - [コメント作成時のAPI [POST]](https://github.com/jphacks/A_2009/wiki/%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E4%BD%9C%E6%88%90%E6%99%82%E3%81%AEAPI-%5BPOST%5D)
+
+- [感想API [POST]](https://github.com/jphacks/A_2009/wiki/%E6%84%9F%E6%83%B3API-%5BPOST%5D)
