@@ -1,5 +1,9 @@
-### エンドポイント （QRコードも同じエンドポイントになるので、）
-`/api/materials/:material__uuid/comments`
+### ※注意事項
+QRコードの読み取った時も同じエンドポイントになります。
+(QRコード読み取りの時には、こちら側で`material__uuid`を入力しておくので、問題ありません。)
+
+### エンドポイント
+`/api/materials/:material__uuid(変数)/comments`
 
 ### リクエスト(body)
 
