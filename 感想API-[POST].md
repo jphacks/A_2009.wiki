@@ -10,9 +10,7 @@ QR : `/api/materials/：material_uuid/impressions`
 
 ```json
 {
-	"impression": {
-		"value": "good"
-	}
+	"value": "good"
 }
 ```
 
