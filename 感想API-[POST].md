@@ -27,3 +27,8 @@ QR : `/api/materials/：material_uuid/impressions`
     "updated_at": "2020-11-05T17:52:33.142+09:00"
 }
 ```
+
+Valueのenum
+- `good` (とても勉強になった)
+- `know_more` (もっと知りたい)
+- `interseting` (面白かった)
