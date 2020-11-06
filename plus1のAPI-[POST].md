@@ -9,8 +9,7 @@
 ```json
 {
 	"comment": {
-		"plus": true,
-		"number": 1
+		"plus": true
 	}
 }
 ```
